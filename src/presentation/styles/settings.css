@@ -1,0 +1,56 @@
+/* 设置、声音菜单、语音指南。 */
+
+.settings, .guide { width: min(60rem, 100%); margin: 0 auto; padding: 1.25rem clamp(18px, 4vw, 32px) 4rem; }
+.settings > h1, .guide h1 { font-size: 2.1rem; }
+.setting-group { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); gap: .75rem 2rem; padding: 1.75rem 0; border-top: 1px solid var(--rule); }
+.settings > h1 + .setting-group { margin-top: 1rem; }
+.setting-group h2 { font-size: 1.125rem; }
+.setting-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; }
+.setting-row + .setting-row { margin-top: 1rem; }
+.setting-row > :first-child { flex: 1 1 10rem; }
+.text-scale-setting { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.text-scale-setting output { min-width: 3.2em; font-variant-numeric: tabular-nums; }
+.progress-tools { display: grid; justify-items: start; gap: 1rem; }
+.file-button { position: relative; cursor: pointer; }
+.file-button input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.file-button:focus-within { outline: 3px solid var(--red); outline-offset: 3px; }
+.clear-progress { padding: 1rem 1.25rem; border: 1.5px solid var(--red); border-radius: 6px; }
+.clear-progress p { margin-bottom: .75rem; }
+
+.voice-fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1rem 1.5rem; }
+.voice-fields label { display: grid; flex: 1 1 13rem; gap: .3rem; min-width: 0; color: var(--mid); font-size: .875rem; }
+.voice-fields select { width: 100%; min-height: 2.75rem; padding: 0 .6rem; border: 1.5px solid var(--rule); border-radius: 6px; background: var(--card); color: var(--ink); font-size: 1rem; }
+.speech-rate { grid-template-columns: minmax(0, 1fr) auto; }
+.speech-rate input { grid-row: 2; width: 100%; min-height: 2.75rem; }
+.speech-rate output { grid-row: 2; align-self: center; min-width: 3.6em; color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
+.modal.voice-menu { width: min(36rem, calc(100% - 36px)); }
+.voice-menu .hint { margin-top: 1rem; }
+.speech-hint { margin-top: .6rem; color: var(--mid); font-size: .875rem; }
+.speech-diagnostics, .engine-download { margin-top: 1.25rem; padding: 1.1rem 1.25rem; border-radius: 6px; background: var(--card); }
+.speech-diagnostics dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .5rem 1.25rem; }
+.speech-diagnostics dt { color: var(--mid); font-size: .875rem; }
+.speech-diagnostics > :is(p, .row) { margin-top: .75rem; }
+.speech-count { margin-left: .4rem; padding: 0 .5rem; border-radius: 1rem; background: var(--soft); font-size: .8125rem; }
+.speech-voice-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .6rem; }
+.speech-voice-list [aria-current] .speech-voice-name { font-weight: 700; }
+.speech-voice-list code, .speech-voice-tag { color: var(--mid); font-size: .8125rem; }
+.engine-download p { margin: .25rem 0 1rem; color: var(--mid); font-size: .9375rem; }
+
+.guide h1 { margin-bottom: .75rem; }
+.guide-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1.25rem; margin-top: .5rem; color: var(--mid); font-size: .875rem; }
+.guide-panel-lead { margin-top: 2.5rem; }
+.guide h2 { margin: 1.25rem 0 .5rem; font-size: 1.3rem; }
+.guide-steps ol { counter-reset: step; }
+.guide-steps li { display: flex; gap: 1.1rem; padding: 1.1rem 0; border-top: 1px solid var(--rule); counter-increment: step; }
+.guide-steps li::before { content: counter(step); display: grid; flex: none; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--strong); color: var(--on-strong); font-weight: 700; }
+.guide-steps li > div { min-width: 0; }
+.guide-action { margin-top: .75rem; }
+.guide-faq { margin-top: 2.5rem; }
+.guide-faq dt { margin-top: 1.1rem; font-weight: 700; }
+.guide-faq dd { color: var(--mid); }
+
+@media (max-width: 700px) {
+    .settings, .guide { padding-bottom: 6.5rem; }
+    .setting-group { grid-template-columns: minmax(0, 1fr); }
+    .modal.voice-menu { width: 100%; }
+}

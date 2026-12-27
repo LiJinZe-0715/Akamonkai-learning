@@ -1,0 +1,101 @@
+/* 「日暮里」设计变量：晨雾的纸底、瓦屋顶的深蓝、赤门的朱红、窗灯的琥珀。
+   这里只放变量；样式里除了线路色，不直接写颜色。 */
+
+:root {
+    color-scheme: light;
+    --paper: #eef3f4;
+    --card: #ffffff;
+    /* 卡片上面再垫一层：气泡、接续、选中的行。 */
+    --soft: #e4ecef;
+    --soft-2: #d3e3ea;
+    --ink: #122a40;
+    --mid: #45617a;
+    --rule: #c5d2d8;
+    /* 实心的深色块，和上面的字。夜间反过来用浅色块。 */
+    --strong: #122a40;
+    --on-strong: #ffffff;
+
+    /* 朱红：文字和描边用 --red，实心按钮用 --button（上面一律白字）。 */
+    --red: #c23022;
+    --button: #c23022;
+    --button-hover: #a5261a;
+    --ok: #1d6b43;
+    --ok-soft: #d5ecdd;
+    --no-soft: #f8dcd6;
+
+    /* 学习画面左边的深色面板，昼夜都是深底浅字。 */
+    --face: #122a40;
+    --face-ink: #ffffff;
+    --face-mid: #b9cad6;
+    --face-line: #ffffff66;
+    --face-right: #17543a;
+    --amber: #ffcf7a;
+    --on-amber: #122a40;
+    --tick-ok: #63c58c;
+    --tick-no: #ff8f7d;
+
+    /* 真题的卷面比页面暖一点，像纸。 */
+    --exam-paper: #faf8f1;
+    --exam-rule: #dcd6c4;
+
+    --shadow: 0 24px 50px -18px #0d2033aa;
+    /* 线路色由页面按教材写在 style 上。 */
+    --line: #45617a;
+
+    --font-latin: "Helvetica Neue", Helvetica, Arial, "Segoe UI";
+    --font-cjk-zh: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC";
+    --font-cjk-ja: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", YuGothic, Meiryo, "Noto Sans CJK JP";
+    --font-sans: var(--font-latin), var(--font-cjk-ja), var(--font-cjk-zh), sans-serif;
+    /* 日文标题用的明朝体。字体文件只裁了站内用到的字（见 fonts.css），缺的字由系统明朝体补。 */
+    --font-title: "Kaisei Tokumin", "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", "Noto Serif JP", "Songti SC", "Noto Serif SC", serif;
+
+    --side: clamp(18px, 4vw, 56px);
+    --glide: cubic-bezier(.3, .8, .3, 1);
+
+    /* 文字倍率。读者拖过滑杆后，index.html 和设置页把他的取值写在 html 上，压过这里的默认值。
+       --font-base 是这块屏幕的默认倍率：两者相除就是相对默认放大了多少，
+       html 的字号按它算，全站尺寸又都用 rem，所以滑杆上的一个数字就能缩放整站。 */
+    --font-scale: 1.25;
+    --font-base: 1.25;
+}
+
+@media (min-width: 900px) {
+    :root {
+        --font-scale: 1.5;
+        --font-base: 1.5;
+    }
+}
+
+/* 汉字按语言选字体。中日共用的字体顺序会让中文先落到日文字体上：
+   字形是日本写法，日文字体里没有的简体字（练、习、们……）又逐字退回雅黑，一句话里混着两种字体。
+   界面语言写在 <html lang>，日文内容各自带 lang="ja"。 */
+:lang(zh) {
+    --font-sans: var(--font-latin), var(--font-cjk-zh), sans-serif;
+}
+
+:lang(ja) {
+    --font-sans: var(--font-latin), var(--font-cjk-ja), var(--font-cjk-zh), sans-serif;
+}
+
+/* 夜间模式：入夜后的同一条街。 */
+[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #0b1c2c;
+    --card: #14293d;
+    --soft: #1d3b52;
+    --soft-2: #28506b;
+    --ink: #eef3f4;
+    --mid: #a3b8c6;
+    --rule: #315168;
+    --strong: #eef3f4;
+    --on-strong: #0b1c2c;
+    --red: #ff9180;
+    --ok: #7fdca6;
+    --ok-soft: #17432f;
+    --no-soft: #4b2624;
+    --face: #1b3a54;
+    --face-right: #1a5a3f;
+    --exam-paper: #182c3e;
+    --exam-rule: #315168;
+    --shadow: 0 24px 50px -18px #000000cc;
+}

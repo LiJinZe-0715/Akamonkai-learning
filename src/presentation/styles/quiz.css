@@ -1,0 +1,52 @@
+/* 作答：选项、填空、对错，和测验的进度格。真题也用同一套选项。 */
+
+.choices { display: grid; gap: .6rem; }
+.choices button { display: flex; align-items: center; gap: 1rem; width: 100%; min-height: 3.9rem; padding: .6rem 1.1rem; border: 1.5px solid var(--rule); border-radius: 6px; background: var(--card); font-size: 1.125rem; line-height: 1.5; }
+.choices i { display: grid; flex: none; place-items: center; width: 1.9rem; height: 1.9rem; border: 1.5px solid currentColor; border-radius: 50%; font: 700 .9375rem/1 var(--font-sans); }
+.choices span { min-width: 0; }
+.choices [aria-pressed="true"] { border-color: var(--ink); background: var(--soft); }
+.choices [aria-pressed="true"] i { border-color: var(--strong); background: var(--strong); color: var(--on-strong); }
+.choices button.is-key { border-color: var(--ok); background: var(--ok-soft); }
+.choices button.is-miss { border-color: var(--red); background: var(--no-soft); }
+.choices .is-key i { border-color: var(--ok); background: var(--ok); color: var(--card); }
+.choices .is-miss i { border-color: var(--red); background: var(--red); color: var(--card); }
+
+.answer > .hint { margin-bottom: .9rem; font-size: 1rem; }
+.fill { display: flex; flex-wrap: wrap; gap: .6rem; }
+.fill input { flex: 1 1 12rem; min-width: 0; height: 3.9rem; padding: 0 1.1rem; border: 2px solid var(--ink); border-radius: 6px; background: var(--card); font-size: 1.4rem; }
+.fill .main { min-height: 3.9rem; }
+.is-right .fill input { border-color: var(--ok); background: var(--ok-soft); }
+.is-wrong .fill input { border-color: var(--red); background: var(--no-soft); }
+.verdict { display: flex; align-items: center; gap: 1.25rem; margin-top: 1.1rem; animation: rise .25s; scroll-margin: 6rem; }
+.verdict strong { color: var(--red); font-size: 1.25rem; }
+.is-right > .verdict strong { color: var(--ok); }
+.verdict .akabeko { flex: none; width: 7.5rem; }
+
+.is-quiz .face { gap: 2.1rem; }
+.ticks { position: absolute; top: 2rem; left: clamp(24px, 4vw, 64px); right: clamp(24px, 4vw, 64px); display: flex; gap: 5px; }
+.ticks i { flex: 1; height: .5rem; border-radius: .25rem; background: #ffffff33; }
+.ticks .is-now { background: #fff; }
+.ticks .is-ok { background: var(--tick-ok); }
+.ticks .is-no { background: var(--tick-no); }
+.ask { text-align: center; }
+.question-text { margin-top: .5rem; font: 900 clamp(1.6rem, 3vw, 2.9rem)/1.5 var(--font-title); overflow-wrap: anywhere; word-break: auto-phrase; }
+.question-text [lang="ja"] { font-family: inherit; }
+.question-text .figure { margin: .5rem auto; }
+.is-quiz .jump { justify-content: center; }
+.stage.tone-right .face { background: var(--face-right); }
+
+.mistakes { width: min(42rem, 100%); margin-top: 1.25rem; text-align: left; }
+.mistakes summary { padding: .5rem 0; color: var(--red); font-weight: 700; text-align: center; }
+.mistakes li { padding: .9rem 0; border-top: 1px solid var(--rule); }
+.mistakes li > p:first-child { font-size: 1.125rem; }
+.mistake-answer { color: var(--ok); font-weight: 700; }
+
+@media (hover: hover) {
+    .choices button:hover:enabled { border-color: var(--ink); }
+}
+
+@media (max-width: 860px) {
+    .is-quiz .face { gap: 1.25rem; min-height: 28vh; }
+    .ticks { top: 1.1rem; left: 1.25rem; right: 1.25rem; }
+    .verdict .akabeko { width: 5.5rem; }
+}

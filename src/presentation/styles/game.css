@@ -1,0 +1,85 @@
+/* 单词游戏：关卡列表、画面、结算。
+   泡泡位置每帧由引擎更新，bottom / transform 一律不加过渡，避免拖影。 */
+
+.game-lobby { display: grid; gap: 1.75rem; width: min(68rem, 100%); margin: 0 auto; padding: 2rem var(--side) 3.75rem; }
+.game-lobby h2 { font: 900 clamp(2rem, 4vw, 3.25rem)/1.3 var(--font-title); }
+.game-lobby header > p { color: var(--mid); }
+.game-rules { display: grid; gap: .3rem; margin-top: .75rem; padding-left: 1.2em; list-style: disc; }
+.game-rules li::marker { color: var(--red); }
+.game-stages { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: .9rem; }
+.game-stage { display: grid; align-content: start; gap: .3rem; padding: 1.1rem 1.25rem; border-top: 6px solid var(--line); border-radius: 6px; background: var(--card); }
+.game-stage-range { overflow: hidden; font-size: 1.25rem; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.game-stage-best { color: var(--ok); font-size: .875rem; font-weight: 700; }
+.game-stars { display: inline-flex; gap: .2rem; color: var(--mid); font-size: 1.4rem; line-height: 1; }
+.game-star.is-on { color: #d99a1c; }
+
+.game-session { display: flex; flex: 1; flex-direction: column; }
+.game-stage-now { flex: none; padding: .1rem .9rem; border-radius: 1rem; background: var(--amber); color: var(--on-amber); font-size: .9375rem; }
+/* 进行中：顶栏、状态、场地、释义牌一屏放完，不滚页面。只有它锁高，结算页照常滚动。 */
+.game-session.is-playing { height: 100vh; height: 100dvh; }
+.game-session.is-playing > .focus-head, .game-hud, .game-chips { flex: none; }
+.game-board { display: flex; flex: 1; flex-direction: column; min-height: 0; width: min(64rem, 100%); margin: 0 auto; padding: .75rem clamp(12px, 3vw, 32px) calc(1rem + env(safe-area-inset-bottom)); }
+.game-hud { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.1rem; margin-bottom: .6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.game-hearts { display: inline-flex; gap: .2rem; color: var(--red); font-size: 1.5rem; line-height: 1; }
+.game-heart.is-lost { color: var(--mid); }
+.game-combo { display: inline-flex; align-items: baseline; gap: .3rem; padding: 0 .75rem; border-radius: 1rem; background: var(--amber); color: var(--on-amber); animation: rise .25s; }
+.game-combo small { font-size: .75em; opacity: .75; }
+.game-pause { min-height: 2.5rem; margin-left: auto; padding: 0 1.1rem; border: 1.5px solid currentColor; border-radius: 6px; font-size: .9375rem; font-weight: 700; }
+
+/* 场地是夜空：泡泡从屋顶上漂起来，漂到顶上的警示线就漏掉了。 */
+.game-field { position: relative; flex: 1 1 auto; min-height: 10rem; border-radius: 8px; background: linear-gradient(#0d2033, #1f4a68); overflow: hidden; }
+.game-topline { position: absolute; inset: 0 0 auto; height: 1.4rem; border-bottom: 2px solid #ff9180; background: repeating-linear-gradient(-45deg, #ff918055 0 9px, transparent 9px 18px); pointer-events: none; }
+
+/* --h 由引擎每帧写入（0 底部 → 1 顶线）。bottom 随场地高度上移，transform 再按自身高度
+   往下补偿，h = 1 时顶边刚好贴场地顶边，泡泡多高都不出场。
+   词必须一行读完：宽度封在一列内（--lane-w），放不下由组件按实测宽度压字号，绝不折行；
+   压到下限还放不下时，组件会放开 --lane-w 并把泡泡拨回场地内。 */
+.game-bubble {
+    position: absolute; bottom: calc(var(--h, 0) * 100%); width: max-content; max-width: var(--lane-w, 100%);
+    padding: .3rem .9rem; border-radius: 2rem; background: var(--amber); color: #122a40; font-size: 1.3rem; font-weight: 700; line-height: 1.3;
+    text-align: center; white-space: nowrap; transform: translate(-50%, calc(var(--h, 0) * 100%)); pointer-events: none;
+}
+.game-lane-1 { background: #aed6e4; }
+.game-lane-2 { background: #a9dcc0; }
+.game-lane-3 { background: #f7bcae; }
+.game-lane-4 { background: #c6d0ea; }
+
+/* 释义牌：恒定 2×2，空格也占位，布局不跳。 */
+.game-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin-top: .75rem; }
+.game-chip { position: relative; display: grid; place-items: center; min-height: 4rem; padding: .6rem 2.2rem; border: 1.5px solid var(--rule); border-radius: 6px; background: var(--card); font-weight: 700; line-height: 1.4; text-align: center; }
+.game-chip-key { position: absolute; top: .4rem; left: .5rem; display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border: 1px solid var(--rule); border-radius: 50%; color: var(--mid); font-size: .75rem; }
+.game-chip:disabled { opacity: .5; }
+
+.game-teaching, .game-paused { position: absolute; inset: 0; z-index: 2; display: grid; place-content: center; justify-items: center; gap: .5rem; padding: 1.25rem; background: #0d2033e0; color: #fff; text-align: center; }
+.game-teaching > *, .game-paused > * { animation: rise .25s; }
+.game-teaching-reason { color: var(--tick-no); font-weight: 700; }
+.game-teaching-word { font: 900 clamp(2rem, 6vw, 3.4rem)/1.3 var(--font-title); }
+.game-teaching-reading { color: var(--amber); font-size: 1.25rem; }
+.game-teaching-meaning { font-size: 1.125rem; }
+.game-paused strong { font-size: 1.75rem; }
+
+.game-result h2 { font-size: clamp(2.2rem, 5vw, 3.75rem); }
+.game-result .akabeko { width: min(13rem, 50vw); }
+.game-result .game-stars { font-size: 2.4rem; }
+.game-result-score { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem; font-size: 1.75rem; }
+.game-new-best { padding: 0 .9rem; border-radius: 1rem; background: var(--amber); color: var(--on-amber); font-size: 1rem; font-weight: 700; }
+.game-result-stats { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.4rem; color: var(--mid); }
+.game-missed { width: min(38rem, 100%); margin-top: .75rem; text-align: left; }
+.game-missed h3 { color: var(--red); font-size: .9375rem; }
+.game-missed-word { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .9rem; padding: .4rem 0; border-top: 1px solid var(--rule); }
+.game-missed-word strong { font-size: 1.25rem; }
+.game-missed-word .say { margin-left: auto; }
+.game-missed-reading { color: var(--mid); }
+
+@media (hover: hover) {
+    .game-stage:hover { box-shadow: 0 0 0 2px var(--ink); }
+    .game-chip:hover:enabled { border-color: var(--ink); background: var(--soft); }
+    .game-pause:hover { background: var(--strong); color: var(--on-strong); }
+}
+
+@media (max-width: 700px) {
+    /* 四张牌必须都在一屏里：字号拉到很大时，按屏宽封顶。 */
+    .game-chip { min-height: min(4rem, 11vh); padding: .5rem .6rem .5rem 1.9rem; font-size: min(.9375rem, 4.6vw); }
+    .game-hud, .game-pause { font-size: min(1rem, 5vw); }
+    .game-bubble { padding: .25rem .6rem; font-size: 1.1rem; }
+}

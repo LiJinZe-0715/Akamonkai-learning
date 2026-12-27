@@ -1,0 +1,72 @@
+/* 考场：卷面、题目、答题卡。 */
+
+.exam .focus-head time { font-size: 1.1875rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.exam-score { display: flex; flex: none; flex-wrap: wrap; align-items: center; gap: .25rem 1.1rem; padding: .5rem 1.75rem; background: var(--soft); }
+.exam-score .akabeko { width: 4.6rem; }
+.exam-score strong { font-size: 1.4rem; }
+.exam-score > span { font: 900 1.5rem/1.4 var(--font-title); }
+
+.desk { display: grid; flex: 1; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); min-height: 0; }
+.paper { padding: 2.1rem clamp(22px, 4vw, 56px); background: var(--exam-paper); overflow: auto; }
+.paper-text { font-size: 1.125rem; line-height: 2.05; }
+.paper-text header { padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--exam-rule); }
+.paper-text h2 { font-size: 1.125rem; }
+.paper-text header p { margin-top: .4rem; color: var(--mid); font-size: .9375rem; line-height: 1.7; }
+.passage-text { text-indent: 1em; }
+.passage-text + .passage-text { margin-top: .9em; }
+.paper-text img { border: 1px solid var(--rule); background: #fff; }
+.listening audio { width: 100%; }
+
+.question { display: flex; flex-direction: column; gap: 1.25rem; padding: 2.1rem clamp(22px, 3.4vw, 52px); background: var(--card); overflow: auto; }
+.question .row { justify-content: space-between; margin-top: .4rem; }
+.question .main { min-width: 11.25rem; }
+.question > .link { align-self: flex-start; padding: 0; }
+.exam-prompt { display: flex; gap: .9rem; margin: .25rem 0 1.1rem; font-size: 1.25rem; font-weight: 700; line-height: 1.7; text-wrap: wrap; }
+.exam-prompt > i { display: grid; flex: none; place-items: center; min-width: 2.25rem; height: 2.25rem; padding: 0 .4rem; border-radius: 4px; background: var(--strong); color: var(--on-strong); font: 700 1rem/1 var(--font-sans); }
+.exam-prompt > span { min-width: 0; }
+.prompt-line { display: block; }
+.marked { font-weight: 700; }
+.marked.is-right { color: var(--ok); }
+.marked.is-wrong { color: var(--red); }
+
+/* 言語知識没有文章，指示放上面一条，题目居中。 */
+.desk.is-single { grid-template: auto minmax(0, 1fr) / 1fr; background: var(--card); }
+.is-single .paper { padding-block: 1.25rem; overflow: visible; }
+.is-single .paper-text, .is-single .question > * { width: 100%; max-width: 47.5rem; margin-inline: auto; }
+.is-single .paper-text header { margin: 0; padding: 0; border: 0; }
+.is-single .question { justify-content: safe center; }
+.is-single .question > .link { width: 100%; align-self: center; text-align: left; }
+
+/* 答题卡。 */
+.sheet { display: flex; flex: none; gap: 1.6rem; padding: .75rem 1.4rem .85rem; background: #122a40; color: #fff; overflow-x: auto; scrollbar-width: thin; scrollbar-color: #ffffff66 transparent; }
+.sheet b { position: sticky; left: 0; color: var(--amber); font-size: .8125rem; }
+.sheet p { max-width: 26rem; font-size: .8125rem; }
+.sheet ol { display: grid; grid-template-rows: auto auto; grid-auto-flow: column; gap: .3rem; margin-top: .3rem; }
+.sheet button { width: 2.25rem; height: 1.75rem; border: 1.5px solid #ffffff66; border-radius: .9rem; font-size: .8125rem; font-variant-numeric: tabular-nums; text-align: center; }
+.sheet .is-filled { background: #fff; color: #122a40; }
+.sheet .is-ok { border-color: #2f8a5b; background: #2a7d52; }
+.sheet .is-no { border-color: #c9402f; background: #c23b2b; }
+.sheet [aria-current] { box-shadow: 0 0 0 3px var(--amber); }
+
+.modal.ask-box { width: min(29rem, calc(100% - 36px)); margin-top: 22vh; }
+.ask-box h2 { font-size: 1.4rem; }
+.ask-box p { margin: .6rem 0 1.4rem; }
+
+@media (hover: hover) {
+    .sheet button:hover { border-color: var(--amber); }
+}
+
+@media (max-width: 860px) {
+    .exam .focus-head h1 { font-size: .9375rem; }
+    .exam-score { padding: .5rem 1rem; }
+    .desk, .desk.is-single { display: flex; flex-direction: column; background: var(--card); }
+    .paper, .question { padding: 1.25rem; overflow: visible; }
+    .question { flex: 1; }
+    .question .row > * { flex: 1; min-width: 0; }
+    .sheet { position: sticky; bottom: 0; z-index: 3; padding: .5rem .9rem calc(.6rem + env(safe-area-inset-bottom)); }
+    .sheet button { width: 2.5rem; height: 2rem; }
+}
+
+@media (max-width: 700px) {
+    .modal.ask-box { width: 100%; margin-top: auto; }
+}

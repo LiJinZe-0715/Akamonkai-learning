@@ -1,0 +1,1998 @@
+{
+  "kind": "lesson",
+  "id": "try-nihongo-noryoku-shiken-n2.12-2",
+  "bookId": "try-nihongo-noryoku-shiken-n2",
+  "title": "第12課 ウォーキングシューズの開発（2）",
+  "modules": {
+    "words": {
+      "kind": "word-module",
+      "items": [
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.0",
+          "word": "ファッション性",
+          "reading": "ふぁっしょんせい",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.0.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.0.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.1",
+          "word": "おしゃれな",
+          "reading": "おしゃれな",
+          "pos": "na-adjective",
+          "lemma": "おしゃれ",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.1.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.1.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.2",
+          "word": "機能性",
+          "reading": "きのうせい",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.2.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.2.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.3",
+          "word": "生まれ変わる",
+          "reading": "うまれかわる",
+          "pos": "verb",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.3.meaning",
+          "patterns": [
+            {
+              "pattern": "N に <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.3.pattern.0.usage"
+            }
+          ],
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.3.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.4",
+          "word": "郊外",
+          "reading": "こうがい",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.4.meaning",
+          "contrasts": [
+            {
+              "word": "田舎",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.4.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.4.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.5",
+          "word": "一戸建て",
+          "reading": "いっこだて",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.5.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.5.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.6",
+          "word": "警部",
+          "reading": "けいぶ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.6.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.6.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.7",
+          "word": "ルート",
+          "reading": "るーと",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.7.meaning",
+          "contrasts": [
+            {
+              "word": "道順",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.7.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.7.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.8",
+          "word": "了承する",
+          "reading": "りょうしょうする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.8.meaning",
+          "patterns": [
+            {
+              "pattern": "N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.8.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "承知する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.8.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.8.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.9",
+          "word": "審査する",
+          "reading": "しんさする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.9.meaning",
+          "patterns": [
+            {
+              "pattern": "N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.9.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "検査する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.9.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.9.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.10",
+          "word": "資金",
+          "reading": "しきん",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.10.meaning",
+          "contrasts": [
+            {
+              "word": "費用",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.10.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.10.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.11",
+          "word": "発注する",
+          "reading": "はっちゅうする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.11.meaning",
+          "patterns": [
+            {
+              "pattern": "N に N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.11.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "注文する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.11.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.11.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.12",
+          "word": "納期",
+          "reading": "のうき",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.12.meaning",
+          "contrasts": [
+            {
+              "word": "締め切り",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.12.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.12.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.13",
+          "word": "風雨",
+          "reading": "ふうう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.13.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.13.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.14",
+          "word": "強まる",
+          "reading": "つよまる",
+          "pos": "verb",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.14.meaning",
+          "patterns": [
+            {
+              "pattern": "N が <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.14.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "強める",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.14.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.14.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.15",
+          "word": "漁",
+          "reading": "りょう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.15.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.15.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.16",
+          "word": "漁船",
+          "reading": "ぎょせん",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.16.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.16.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.17",
+          "word": "グローバル化する",
+          "reading": "ぐろーばるかする",
+          "pos": "verbal-noun",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.17.meaning",
+          "patterns": [
+            {
+              "pattern": "N が <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.17.pattern.0.usage"
+            }
+          ],
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.17.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.18",
+          "word": "語学力",
+          "reading": "ごがくりょく",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.18.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.18.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.19",
+          "word": "必要性",
+          "reading": "ひつようせい",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.19.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.19.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.20",
+          "word": "高まる",
+          "reading": "たかまる",
+          "pos": "verb",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.20.meaning",
+          "patterns": [
+            {
+              "pattern": "N が <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.20.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "高くなる",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.20.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.20.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.21",
+          "word": "不況",
+          "reading": "ふきょう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.21.meaning",
+          "contrasts": [
+            {
+              "word": "不景気",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.21.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.21.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.22",
+          "word": "収入",
+          "reading": "しゅうにゅう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.22.meaning",
+          "contrasts": [
+            {
+              "word": "給料",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.22.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.22.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.23",
+          "word": "汚職",
+          "reading": "おしょく",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.23.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.23.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.24",
+          "word": "薄れる",
+          "reading": "うすれる",
+          "pos": "verb",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.24.meaning",
+          "patterns": [
+            {
+              "pattern": "N が <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.24.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "薄まる",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.24.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.24.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.25",
+          "word": "広告",
+          "reading": "こうこく",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.25.meaning",
+          "contrasts": [
+            {
+              "word": "宣伝",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.25.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.25.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.26",
+          "word": "店頭",
+          "reading": "てんとう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.26.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.26.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.27",
+          "word": "手渡す",
+          "reading": "てわたす",
+          "pos": "verb",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.27.meaning",
+          "patterns": [
+            {
+              "pattern": "N に N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.27.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "渡す",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.27.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.27.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.28",
+          "word": "物価",
+          "reading": "ぶっか",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.28.meaning",
+          "contrasts": [
+            {
+              "word": "値段",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.28.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.28.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.29",
+          "word": "景気",
+          "reading": "けいき",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.29.meaning",
+          "patterns": [
+            {
+              "pattern": "<w> が いい",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.29.pattern.0.usage"
+            }
+          ],
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.29.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.30",
+          "word": "出費",
+          "reading": "しゅっぴ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.30.meaning",
+          "contrasts": [
+            {
+              "word": "支出",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.30.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.30.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.31",
+          "word": "試食会",
+          "reading": "ししょくかい",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.31.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.31.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.32",
+          "word": "舞台公演",
+          "reading": "ぶたいこうえん",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.32.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.32.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.33",
+          "word": "公開する",
+          "reading": "こうかいする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.33.meaning",
+          "patterns": [
+            {
+              "pattern": "N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.33.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "発表する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.33.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.33.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.34",
+          "word": "リハーサル",
+          "reading": "りはーさる",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.34.meaning",
+          "contrasts": [
+            {
+              "word": "練習",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.34.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.34.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.35",
+          "word": "報道関係者",
+          "reading": "ほうどうかんけいしゃ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.35.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.35.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.36",
+          "word": "国王",
+          "reading": "こくおう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.36.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.36.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.37",
+          "word": "警備する",
+          "reading": "けいびする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.37.meaning",
+          "patterns": [
+            {
+              "pattern": "N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.37.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "警戒する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.37.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.37.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.38",
+          "word": "体制",
+          "reading": "たいせい",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.38.meaning",
+          "contrasts": [
+            {
+              "word": "態勢",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.38.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.38.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.39",
+          "word": "接近する",
+          "reading": "せっきんする",
+          "pos": "verbal-noun",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.39.meaning",
+          "patterns": [
+            {
+              "pattern": "N に <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.39.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "近づく",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.39.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.39.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.40",
+          "word": "発達する",
+          "reading": "はったつする",
+          "pos": "verbal-noun",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.40.meaning",
+          "patterns": [
+            {
+              "pattern": "N が <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.40.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "発展する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.40.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.40.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.41",
+          "word": "行動範囲",
+          "reading": "こうどうはんい",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.41.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.41.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.42",
+          "word": "再開発",
+          "reading": "さいかいはつ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.42.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.42.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.43",
+          "word": "要望書",
+          "reading": "ようぼうしょ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.43.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.43.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.44",
+          "word": "署名する",
+          "reading": "しょめいする",
+          "pos": "verbal-noun",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.44.meaning",
+          "patterns": [
+            {
+              "pattern": "N に <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.44.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "サインする",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.44.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.44.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.45",
+          "word": "結論",
+          "reading": "けつろん",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.45.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.45.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.46",
+          "word": "構造",
+          "reading": "こうぞう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.46.meaning",
+          "contrasts": [
+            {
+              "word": "仕組み",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.46.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.46.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.47",
+          "word": "欠陥",
+          "reading": "けっかん",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.47.meaning",
+          "contrasts": [
+            {
+              "word": "欠点",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.47.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.47.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.48",
+          "word": "アイドル",
+          "reading": "あいどる",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.48.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.48.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.49",
+          "word": "アンコール",
+          "reading": "あんこーる",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.49.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.49.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.50",
+          "word": "要望する",
+          "reading": "ようぼうする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.50.meaning",
+          "patterns": [
+            {
+              "pattern": "N に N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.50.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "要求する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.50.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.50.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.51",
+          "word": "循環バス",
+          "reading": "じゅんかんばす",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.51.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.51.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.52",
+          "word": "経路",
+          "reading": "けいろ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.52.meaning",
+          "contrasts": [
+            {
+              "word": "ルート",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.7.meaning",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.52.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.53",
+          "word": "変更する",
+          "reading": "へんこうする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.53.meaning",
+          "patterns": [
+            {
+              "pattern": "N を N に <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.53.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "変化する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.53.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.53.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.54",
+          "word": "視聴者",
+          "reading": "しちょうしゃ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.54.meaning",
+          "contrasts": [
+            {
+              "word": "観客",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.54.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.54.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.55",
+          "word": "業績",
+          "reading": "ぎょうせき",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.55.meaning",
+          "contrasts": [
+            {
+              "word": "実績",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.55.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.55.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.56",
+          "word": "仕入れ値",
+          "reading": "しいれね",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.56.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.56.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.57",
+          "word": "競争",
+          "reading": "きょうそう",
+          "pos": "verbal-noun",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.57.meaning",
+          "patterns": [
+            {
+              "pattern": "N と <w>する",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.57.pattern.0.usage"
+            }
+          ],
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.57.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.58",
+          "word": "ニーズ",
+          "reading": "にーず",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.58.meaning",
+          "contrasts": [
+            {
+              "word": "需要",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.58.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.58.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.59",
+          "word": "アンケート調査",
+          "reading": "あんけーとちょうさ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.59.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.59.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.60",
+          "word": "市場調査",
+          "reading": "しじょうちょうさ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.60.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.60.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.61",
+          "word": "抜群",
+          "reading": "ばつぐん",
+          "pos": "na-adjective",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.61.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.61.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.62",
+          "word": "盗む",
+          "reading": "ぬすむ",
+          "pos": "verb",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.62.meaning",
+          "patterns": [
+            {
+              "pattern": "N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.62.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "奪う",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.62.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.62.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.63",
+          "word": "天候",
+          "reading": "てんこう",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.63.meaning",
+          "contrasts": [
+            {
+              "word": "天気",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.63.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.63.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.64",
+          "word": "活躍する",
+          "reading": "かつやくする",
+          "pos": "verbal-noun",
+          "transitivity": "intransitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.64.meaning",
+          "patterns": [
+            {
+              "pattern": "N として <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.64.pattern.0.usage"
+            }
+          ],
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.64.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.65",
+          "word": "信頼",
+          "reading": "しんらい",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.65.meaning",
+          "contrasts": [
+            {
+              "word": "信用",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.65.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.65.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.66",
+          "word": "導入する",
+          "reading": "どうにゅうする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.66.meaning",
+          "patterns": [
+            {
+              "pattern": "N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.66.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "輸入する",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.66.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.66.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.67",
+          "word": "見直す",
+          "reading": "みなおす",
+          "pos": "verb",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.67.meaning",
+          "patterns": [
+            {
+              "pattern": "N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.67.pattern.0.usage"
+            }
+          ],
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.67.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.68",
+          "word": "提出する",
+          "reading": "ていしゅつする",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.68.meaning",
+          "patterns": [
+            {
+              "pattern": "N に N を <w>",
+              "usageId": "try-nihongo-noryoku-shiken-n2.12-2.word.68.pattern.0.usage"
+            }
+          ],
+          "contrasts": [
+            {
+              "word": "出す",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.68.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.68.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.69",
+          "word": "進路",
+          "reading": "しんろ",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.69.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.69.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.70",
+          "word": "印鑑",
+          "reading": "いんかん",
+          "pos": "noun",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.70.meaning",
+          "analysisId": "try-nihongo-noryoku-shiken-n2.12-2.word.70.analysis",
+          "questions": []
+        },
+        {
+          "kind": "word",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.word.71",
+          "word": "声援",
+          "reading": "せいえん",
+          "pos": "verbal-noun",
+          "transitivity": "transitive",
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.word.71.meaning",
+          "contrasts": [
+            {
+              "word": "応援",
+              "glossId": "try-nihongo-noryoku-shiken-n2.12-2.word.71.contrast.0.gloss",
+              "differenceId": "try-nihongo-noryoku-shiken-n2.12-2.word.71.contrast.0.difference"
+            }
+          ],
+          "questions": []
+        }
+      ]
+    },
+    "dialogues": {
+      "kind": "dialogue-module",
+      "items": [
+        {
+          "kind": "dialogue",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0",
+          "title": "会話：ウォーキングシューズの開発（2）",
+          "lines": [
+            {
+              "role": "川口",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.line.0.translation",
+              "sentences": [
+                {
+                  "kind": "sentence",
+                  "text": "ええ。"
+                },
+                {
+                  "kind": "sentence",
+                  "text": "だから新商品を作るとしたら、ファッション性も重視しないと。"
+                }
+              ]
+            },
+            {
+              "role": "山下",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.line.1.translation",
+              "sentences": [
+                {
+                  "kind": "sentence",
+                  "text": "おしゃれで、疲れない靴ということですよね。"
+                }
+              ]
+            },
+            {
+              "role": "川口",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.line.2.translation",
+              "sentences": [
+                {
+                  "kind": "sentence",
+                  "text": "ええ。"
+                },
+                {
+                  "kind": "sentence",
+                  "text": "作る以上は、今までにないものを作りたいですね。"
+                }
+              ]
+            },
+            {
+              "role": "山下",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.line.3.translation",
+              "sentences": [
+                {
+                  "kind": "sentence",
+                  "text": "デザイン次第で、ヒット商品になりますよ。"
+                }
+              ]
+            },
+            {
+              "role": "川口",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.line.4.translation",
+              "sentences": [
+                {
+                  "kind": "sentence",
+                  "text": "この業界も競争が厳しくなる一方ですけど、ニーズに合った商品なら絶対売れますよね。"
+                }
+              ]
+            },
+            {
+              "role": "山下",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.line.5.translation",
+              "sentences": [
+                {
+                  "kind": "sentence",
+                  "text": "それじゃ、新製品の開発に先立って、アンケート調査が必要になりますね。"
+                }
+              ]
+            },
+            {
+              "role": "川口",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.line.6.translation",
+              "sentences": [
+                {
+                  "kind": "sentence",
+                  "text": "そうですね。"
+                },
+                {
+                  "kind": "sentence",
+                  "text": "市場調査をした上で、若い社会人の声にこたえた「見た目もよくて機能性抜群」の商品を考えましょう。"
+                }
+              ]
+            }
+          ],
+          "questions": [],
+          "introductionId": "try-nihongo-noryoku-shiken-n2.12-2.dialogue.0.introduction"
+        }
+      ]
+    },
+    "grammar": {
+      "kind": "grammar-module",
+      "items": [
+        {
+          "kind": "grammar",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0",
+          "title": "113 新商品を作るとしたら",
+          "examples": [
+            {
+              "kind": "sentence",
+              "text": "もし、生まれ変われるとしたら、私は鳥になりたい。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.0.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "家を買うとしたら、郊外の庭付きの一戸建てがいい。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.1.translation"
+            },
+            {
+              "kind": "dialogue",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.2",
+              "lines": [
+                {
+                  "role": "A",
+                  "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.2.line.0.translation",
+                  "sentences": [
+                    {
+                      "kind": "sentence",
+                      "text": "警部、犯人が持っていた絵はにせものだったそうですよ。"
+                    }
+                  ]
+                },
+                {
+                  "role": "B",
+                  "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.2.line.1.translation",
+                  "sentences": [
+                    {
+                      "kind": "sentence",
+                      "text": "うーん。"
+                    },
+                    {
+                      "kind": "sentence",
+                      "text": "盗まれた絵がにせものだったとすれば、本物は誰が持っているのだろう？"
+                    }
+                  ]
+                }
+              ],
+              "questions": []
+            },
+            {
+              "kind": "dialogue",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.3",
+              "lines": [
+                {
+                  "role": "A",
+                  "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.3.line.0.translation",
+                  "sentences": [
+                    {
+                      "kind": "sentence",
+                      "text": "山田さん、来週は出張で講英社の出版記念パーティーに出られないんだって。"
+                    }
+                  ]
+                },
+                {
+                  "role": "B",
+                  "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.example.3.line.1.translation",
+                  "sentences": [
+                    {
+                      "kind": "sentence",
+                      "text": "困ったな。"
+                    },
+                    {
+                      "kind": "sentence",
+                      "text": "山田さんが出席できないとすると、誰かに代わりに行ってもらわなきゃ。"
+                    }
+                  ]
+                }
+              ],
+              "questions": []
+            }
+          ],
+          "noteIds": [],
+          "children": [],
+          "questions": [
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.0",
+              "prompt": [
+                {
+                  "japanese": "A：伊藤さんの結婚祝い、（　）何がいいかな？ B：何でもいいんじゃない？私はデパートで見つけたかわいい食器を送ったけど…。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.0.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.0.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "あげるとしたら"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "あげたら"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.1",
+              "prompt": [
+                {
+                  "japanese": "先週の日曜日、映画を見に（　）先生も来ていて、びっくりした。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.1.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.1.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "行くとしたら"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "行ったら"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.2",
+              "prompt": [
+                {
+                  "japanese": "彼と映画を見に（　）、ロマンチックな映画よりホラー映画がいい。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.2.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.2.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "行くとしたら"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "行ったら"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.3",
+              "prompt": [
+                {
+                  "japanese": "10時までに（　）、先に出発しますから、あとから来てください。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.3.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.question.3.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "来ないとしたら"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "来なかったら"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            }
+          ],
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.meaning",
+          "formationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.formation",
+          "usageId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.usage",
+          "pitfallId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.0.pitfall"
+        },
+        {
+          "kind": "grammar",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1",
+          "title": "114 デザイン次第で",
+          "examples": [
+            {
+              "kind": "sentence",
+              "text": "登山ルートは天候次第で変更する場合もありますので、ご了承ください。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.example.0.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "今度の審査の結果次第で、国から研究資金がもらえるかどうか決まる。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.example.1.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "世の中は金次第だと言われるが、お金では買えないものもある。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.example.2.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "工事開始時期がいつになるかは、発注した材料の納期次第だ。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.example.3.translation"
+            }
+          ],
+          "noteIds": [],
+          "children": [],
+          "questions": [],
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.meaning",
+          "formationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.formation",
+          "usageId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.usage",
+          "pitfallId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.1.pitfall"
+        },
+        {
+          "kind": "grammar",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2",
+          "title": "115 厳しくなる一方です",
+          "examples": [
+            {
+              "kind": "sentence",
+              "text": "ここは静かな町だったのに、テレビで紹介されて以来、観光客が増える一方だ。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.example.0.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "風雨は強まる一方で、漁に出た漁船がまだ帰らず、関係者は心配している。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.example.1.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "グローバル化が進んで、語学力の必要性は高まる一方だ。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.example.2.translation"
+            }
+          ],
+          "noteIds": [],
+          "children": [
+            {
+              "kind": "grammar",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.grammar.0",
+              "title": "～ばかり",
+              "examples": [
+                {
+                  "kind": "sentence",
+                  "text": "円高が進んで、景気が悪くなるばかりだ。",
+                  "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.grammar.0.example.0.translation"
+                },
+                {
+                  "kind": "sentence",
+                  "text": "部屋代、学費、生活費と出費は増えるばかりだ。",
+                  "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.grammar.0.example.1.translation"
+                }
+              ],
+              "noteIds": [],
+              "children": [],
+              "questions": [],
+              "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.grammar.0.meaning",
+              "formationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.grammar.0.formation"
+            }
+          ],
+          "questions": [
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.0",
+              "prompt": [
+                {
+                  "japanese": "政治家の汚職事件が続き、政府に対する信頼は薄れる一方だ。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.0.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.0.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "彼女は歌手として活躍する一方、最近、映画にも出始めた。"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "不況で収入が減る一方だ。"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.1",
+              "prompt": [
+                {
+                  "japanese": "新製品の紹介のために、インターネットで広告を流す一方で、直接店頭でサンプルの手渡しも行っている。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.1.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.1.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "彼女は歌手として活躍する一方、最近、映画にも出始めた。"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "不況で収入が減る一方だ。"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.2",
+              "prompt": [
+                {
+                  "japanese": "物価が上がる一方で、留学生の生活も大変だろうと思う。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.2.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.question.2.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "彼女は歌手として活躍する一方、最近、映画にも出始めた。"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "不況で収入が減る一方だ。"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            }
+          ],
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.meaning",
+          "formationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.formation",
+          "usageId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.usage",
+          "pitfallId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.2.pitfall"
+        },
+        {
+          "kind": "grammar",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3",
+          "title": "116 開発に先立って",
+          "examples": [
+            {
+              "kind": "sentence",
+              "text": "レストランの開店に先立って、試食会が開かれた。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.example.0.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "新しい機械の導入に先立ち、工場内で説明会が行われた。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.example.1.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "舞台公演に先立つ公開リハーサルに多くの報道関係者が集まった。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.example.2.translation"
+            }
+          ],
+          "noteIds": [],
+          "children": [],
+          "questions": [
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.0",
+              "prompt": [
+                {
+                  "japanese": "国王の来日（　）警備体制が見直された。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.0.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.0.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "に先立って"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "につれて"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.1",
+              "prompt": [
+                {
+                  "japanese": "入社試験（　）会社説明会に1,000人が集まった。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.1.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.1.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "に先立つ"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "にわたる"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.2",
+              "prompt": [
+                {
+                  "japanese": "台風の接近（　）風雨が強くなった。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.2.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.2.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "に先立って"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "にともなって"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.3",
+              "prompt": [
+                {
+                  "japanese": "交通機関の発達（　）人々の行動範囲も広がっていった。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.3.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.question.3.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "に先立って"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "とともに"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            }
+          ],
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.meaning",
+          "formationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.formation",
+          "usageId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.usage",
+          "pitfallId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.3.pitfall"
+        },
+        {
+          "kind": "grammar",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4",
+          "title": "117 市場調査をした上で",
+          "examples": [
+            {
+              "kind": "sentence",
+              "text": "駅前の再開発については、住民の皆さんの意見をまとめた上で、市に要望書を提出したいと思います。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.example.0.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "卒業後の進路は家族とよく相談した上で、決めたいと思います。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.example.1.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "契約書の内容をご確認の上、こちらに署名と印鑑をお願いいたします。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.example.2.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "来年度の留学生の受け入れに関しては、十分検討した上で結論を出したいと思います。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.example.3.translation"
+            }
+          ],
+          "noteIds": [],
+          "children": [],
+          "questions": [
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.0",
+              "prompt": [
+                {
+                  "japanese": "A：食事、どうする？ B：ゆっくり食べたいから、映画を見た（　）食事しようよ。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.0.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.0.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "上で"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "後で"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.1",
+              "prompt": [
+                {
+                  "japanese": "どんな仕事につくかはよく考えた（　）決めたほうがいいですよ。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.1.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.1.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "上で"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "あげく"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.2",
+              "prompt": [
+                {
+                  "japanese": "担当の者とよく相談した（　）後日、お返事させていただきます。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.2.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.2.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "上で"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "きり"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.3",
+              "prompt": [
+                {
+                  "japanese": "調べた（　）当社の製品には構造上の欠陥はありませんでした。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.3.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.question.3.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "上で"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "限り"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            }
+          ],
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.meaning",
+          "formationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.formation",
+          "usageId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.usage",
+          "pitfallId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.4.pitfall"
+        },
+        {
+          "kind": "grammar",
+          "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5",
+          "title": "118 社会人の声にこたえた",
+          "examples": [
+            {
+              "kind": "sentence",
+              "text": "そのアイドルはコンサートの最後にアンコールにこたえてもう１曲歌った。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.example.0.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "地域住民の要望にこたえて、循環バスの経路を変更することにした。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.example.1.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "ワールドカップで大川選手はサポーターの声援にこたえて大活躍した。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.example.2.translation"
+            },
+            {
+              "kind": "sentence",
+              "text": "皆様のご要望におこたえして、営業時間を午後11時までといたしました。",
+              "translationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.example.3.translation"
+            }
+          ],
+          "noteIds": [],
+          "children": [],
+          "questions": [
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.0",
+              "prompt": [
+                {
+                  "japanese": "このドラマは、もう一度見たいという視聴者の声（　）再放送されることになった。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.0.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.0.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "にこたえて"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "に応じて"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.1",
+              "prompt": [
+                {
+                  "japanese": "本田君は部長の期待（　）今月トップの業績を上げた。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.1.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.1.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "にこたえて"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "に応じて"
+                  }
+                ]
+              ],
+              "answer": [
+                0
+              ]
+            },
+            {
+              "kind": "choice",
+              "id": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.2",
+              "prompt": [
+                {
+                  "japanese": "高級な寿司屋はその日の魚の仕入れ値（　）値段を決めている。"
+                },
+                {
+                  "textId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.2.prompt.1"
+                }
+              ],
+              "explanationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.question.2.explanation",
+              "options": [
+                [
+                  {
+                    "japanese": "にこたえて"
+                  }
+                ],
+                [
+                  {
+                    "japanese": "に応じて"
+                  }
+                ]
+              ],
+              "answer": [
+                1
+              ]
+            }
+          ],
+          "meaningId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.meaning",
+          "formationId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.formation",
+          "usageId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.usage",
+          "pitfallId": "try-nihongo-noryoku-shiken-n2.12-2.grammar.5.pitfall"
+        }
+      ]
+    }
+  },
+  "wordQuiz": true
+}

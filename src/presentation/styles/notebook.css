@@ -1,0 +1,48 @@
+/* 生词本，和查找的弹窗。 */
+
+.notebook { padding: 1.25rem var(--side) 3.75rem; }
+.notebook > header { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.25rem; margin-bottom: 1.6rem; }
+.notebook h1 { font-size: 2.1rem; }
+.notebook > header p { flex: 1; color: var(--mid); }
+.notes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.4rem), 1fr)); gap: .9rem; }
+.notes li { display: flex; flex-direction: column; border-top: 6px solid var(--strong); border-radius: 6px; background: var(--card); }
+.notes a { flex: 1; padding: 1.1rem 1.25rem .4rem; }
+.notes small { display: block; color: var(--red); font-size: .875rem; }
+.notes b { display: block; font: 900 1.9rem/1.35 var(--font-title); overflow-wrap: anywhere; }
+.notes b [lang] { font-family: inherit; }
+.notes li > div { display: flex; justify-content: flex-end; padding: 0 .6rem .6rem; }
+
+.record { max-width: 47rem; margin-top: 3rem; }
+.record h2 { font-size: 1.3rem; }
+.record ul { margin-top: .75rem; }
+.record a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-top: 1px solid var(--rule); }
+.record small { display: block; color: var(--mid); font-size: .8125rem; }
+.record b { flex: none; font-variant-numeric: tabular-nums; }
+
+.modal.finder { background: var(--card); }
+.finder .modal-body { padding: 0; }
+.finder-box { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: .75rem; padding: .6rem .75rem .6rem 1.4rem; border-bottom: 1px solid var(--rule); background: var(--card); }
+.finder-box input { flex: 1; min-width: 0; height: 3.25rem; background: none; font-size: 1.25rem; outline: 0; }
+.finder-note { padding: .75rem 1.4rem; color: var(--mid); font-size: .875rem; }
+.finder li a { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) minmax(0, 11rem); align-items: center; gap: .75rem; padding: .7rem 1.4rem; scroll-margin: 4.6rem 0; }
+.finder [aria-current] { background: var(--soft); }
+.finder em { color: var(--red); font-size: .8125rem; font-style: normal; font-weight: 700; }
+.finder li span > [lang="ja"] { font-size: 1.0625rem; font-weight: 700; }
+.finder li small { display: block; color: var(--mid); font-size: .875rem; }
+.finder li i { color: var(--mid); font-size: .75rem; font-style: normal; text-align: right; }
+.finder .blank { min-height: 18rem; }
+
+@media (hover: hover) {
+    .notes a:hover b, .record a:hover { color: var(--red); }
+    .finder li a:hover { background: var(--soft); }
+}
+
+@media (max-width: 700px) {
+    .notebook { padding-bottom: 6.5rem; }
+    .notes { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); }
+    .notes a { padding: .9rem .9rem .25rem; }
+    .notes b { font-size: 1.5rem; }
+    .finder li a { grid-template-columns: 2.6rem minmax(0, 1fr); padding: .7rem 1rem; }
+    .finder li i { grid-column: 2; text-align: left; }
+    .finder li br { display: none; }
+}
